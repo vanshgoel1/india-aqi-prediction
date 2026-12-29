@@ -2,7 +2,7 @@
 
 Forecasting the daily Air Quality Index (AQI) of 53 Indian cities 1, 3 and 7 days ahead, with one shared model for all cities.
 
-**[Try the live demo]([https://india-aqi-forecast.streamlit.app])**
+**[Try the live demo](https://india-aqi-forecast.streamlit.app)**
 
 On unseen data from January 2025 to November 2026, the final models cut forecast error by **25%, 18% and 20%** at 1, 3 and 7 days, compared with assuming AQI stays the same as today.
 
